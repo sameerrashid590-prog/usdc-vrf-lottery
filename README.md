@@ -1,5 +1,15 @@
 # USDC lottery with VRF
 
+## Recovered assignment
+
+The Foundry raffle, local mock, deployment scripts and seven test functions come from the lottery discussion. The contract and test suite join the incremental lesson steps. Run forge test inside original/ with the lesson dependencies installed. Exact dependency commits were unavailable.
+
+[Open the recovered files](./original/)
+
+## Earlier upload and practice files
+
+The notes below accompanied the earlier upload. Files elsewhere in this repository include reconstructed practice examples.
+
 ## Earlier Foundry exercise
 
 The original RaffleUSDC exercise used Chainlink VRF and Automation. Its seven reported passing tests covered entry, a single winner, entry restrictions during calculation, entry into the next round, payout to the only player, and upkeep eligibility before the interval or with no players.
